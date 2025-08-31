@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__notionApi__API-post-search",
+      "mcp__notionApi__API-get-block-children",
+      "mcp__notionApi__API-retrieve-a-page",
+      "mcp__shrimp-task-manager__plan_task",
+      "mcp__filesystem__list_allowed_directories",
+      "mcp__filesystem__list_directory",
+      "mcp__filesystem__search_files",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /.claude/**)",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /.vscode/**)",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /.claude/**)",
+      "WebSearch",
+      "mcp__shrimp-task-manager__analyze_task",
+      "Read(/Users/jeonjiseong/Documents/CSharp/MatchGame/MatchGame/**)",
+      "Read(/Users/jeonjiseong/Documents/dotnet-ts-labs/labs/day01-hello-csharp/**)",
+      "mcp__shrimp-task-manager__reflect_task",
+      "mcp__shrimp-task-manager__split_tasks",
+      "mcp__shrimp-task-manager__list_tasks",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /BooksManagement.API/**)",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /BooksManagement.API/**)",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /BooksManagement.API/**)",
+      "Bash(lsof:*)",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /BooksManagement.API/Properties/**)",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /BooksManagement.API/**)",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /BooksManagement.API/**)",
+      "Read(/Users/jeonjiseong/Documents/BooksManagement /BooksManagement.API/**)",
+      "Bash(git add:*)",
+      "Bash(git reset:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
