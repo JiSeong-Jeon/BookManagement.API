@@ -1,6 +1,62 @@
+# macOS
 .DS_Store
-bin/
-obj/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
 *.user
 *.suo
-.vs/
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+[Pp]ackages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Configuration files with sensitive data
+appsettings.local.json
+appsettings.Development.json
+appsettings.Production.json
+*.pfx
+*.p12
+.env
+secrets.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Claude Code
+.claude/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.log
